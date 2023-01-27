@@ -1,4 +1,3 @@
-Welcome to the Note wiki!
 External Dependency Manager for Unity
 ========
 
